@@ -1,0 +1,123 @@
+/* Leaf-only reference typography, loaded after campaign and video layouts. */
+.idp-page { font-size: 16px; line-height: 1.6; }
+.idp-page .idp-hero h1 {
+  font-size: clamp(2.25rem, 4.2vw, 3rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: 0.02em;
+  text-wrap: balance;
+}
+.idp-page h2,
+.idp-page .idp-request-copy h2,
+.idp-page .idp-faq h2,
+.idp-page .idp-final h2 {
+  font-size: clamp(1.9rem, 3.4vw, 2.375rem);
+  font-weight: 800;
+  line-height: 1.3;
+  letter-spacing: 0.02em;
+  text-wrap: balance;
+}
+.idp-page h3,
+.idp-page .idp-steps h3,
+.idp-page .idp-features-grid h3 {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.4;
+  text-wrap: balance;
+}
+.idp-page .idp-eyebrow,
+.idp-page .idp-hero .idp-eyebrow {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: 0.12em;
+  max-width: none;
+}
+.idp-page .idp-intro,
+.idp-page .idp-hero-body,
+.idp-page .idp-video-intro,
+.idp-page .idp-request-copy > p,
+.idp-page .idp-final p:not(.idp-eyebrow) {
+  font-size: 18px;
+  line-height: 1.6;
+}
+.idp-page .idp-benefits p,
+.idp-page .idp-steps p,
+.idp-page .idp-features-grid p,
+.idp-page .idp-workloads article p,
+.idp-page .idp-request-copy li {
+  font-size: 16px;
+  line-height: 1.55;
+}
+.idp-page .idp-hero-note,
+.idp-page .idp-workload-note,
+.idp-page .idp-request-note,
+.idp-page .idp-video-actions > span,
+.idp-page .idp-prototype,
+.idp-page .idp-required-note,
+.idp-page .idp-legal,
+.idp-page .idp-form .idp-error,
+.idp-page .idp-preview-notice,
+.idp-page .idp-footer .fx-shell,
+.idp-page .idp-video-dialog-note,
+.idp-page .idp-video-fallback {
+  font-size: 15px;
+  line-height: 1.55;
+}
+.idp-page .idp-brand span,
+.idp-page .idp-hero-bottom { font-size: 12px; line-height: 1.55; }
+.idp-page .idp-hero-bottom { flex-wrap: wrap; }
+.idp-page .idp-form-top > span:first-child { font-size: 20px; font-weight: 700; line-height: 1.4; }
+.idp-page .idp-form label { font-size: 16px; line-height: 1.55; }
+.idp-page .idp-form input,
+.idp-page .idp-form textarea,
+.idp-page .idp-form select,
+.idp-page .idp-form input::placeholder,
+.idp-page .idp-form textarea::placeholder { font-size: 16px; line-height: 1.55; }
+.idp-page .idp-form input,
+.idp-page .idp-form select { min-height: 48px; height: auto; }
+.idp-page .idp-accordion button {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.idp-page .idp-accordion [role="region"] { font-size: 16px; line-height: 1.6; }
+.idp-page .idp-cta,
+.idp-page .idp-cta-compact,
+.idp-page .idp-secondary {
+  height: 48px;
+  min-height: 48px;
+  padding: 0 28px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+  white-space: nowrap;
+  justify-content: center;
+  max-width: 100%;
+}
+.idp-page .idp-secondary { border: 1px solid var(--idp-video-line); }
+.idp-page .idp-hero-actions .idp-cta,
+.idp-page .idp-final .idp-cta { justify-content: center; }
+.idp-page .idp-video-fallback a { font-size: 16px; font-weight: 600; }
+.idp-page .idp-video-dialog-header h2 { font-size: 20px; letter-spacing: 0.02em; }
+.idp-page .idp-section,
+.idp-page .idp-request,
+.idp-page .idp-final,
+.idp-page .idp-video-band { padding-block: 80px; }
+@media (min-width: 1024px) {
+  .idp-page .idp-hero h1 { line-height: 1.3; }
+  .idp-page .idp-section,
+  .idp-page .idp-request,
+  .idp-page .idp-final,
+  .idp-page .idp-video-band { padding-block: 96px; }
+}
+@media (max-width: 767px) {
+  .idp-page .idp-cta,
+  .idp-page .idp-cta-compact,
+  .idp-page .idp-secondary { padding-inline: 20px; }
+  .idp-page .idp-hero-actions { flex-direction: row; flex-wrap: wrap; gap: 16px; }
+  .idp-page .idp-hero-actions .idp-cta { width: auto; }
+  .idp-page .idp-video-actions { gap: 12px; }
+}
